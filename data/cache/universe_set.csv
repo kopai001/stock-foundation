@@ -1,0 +1,42 @@
+ticker,company_name,sector,market_cap_b_thb,pe_ttm,div_yield_pct,eps_ttm,price,price_6m_pct,price_1y_pct,beta,data_source,data_date
+DELTA,Delta Electronics,Electronic Technology,4140,146.66,0.18,2.28,334,-,-,1.2,TradingView,2026-05-26
+ADVANC,Advanced Info Service,Communications,1060,20.78,4.31,17.08,355,12.38,19.19,0.57,TradingView,2026-05-26
+PTT,PTT Public,Energy,1050,11.32,5.71,3.25,36.75,-,-,0.8,TradingView,2026-05-26
+GULF,Gulf Development,Utilities,907.6,10.39,1.73,5.96,62.0,51.22,47.62,1.51,TradingView,2026-05-26
+AOT,Airports of Thailand,Transportation,753.57,43.41,1.54,1.27,55.0,-,-,0.9,TradingView,2026-05-26
+PTTEP,PTT Exploration & Production,Energy,599.47,10.43,5.79,13.99,146.0,40.76,-,0.31,TradingView,2026-05-26
+KTB,Krung Thai Bank,Finance/Banking,486.6,10.07,5.68,3.50,35.25,28.44,56.25,0.50,TradingView,2026-05-26
+TRUE,True Corporation,Communications,476.82,33.84,1.38,0.41,13.9,-,-,1.2,TradingView,2026-05-26
+KBANK,Kasikornbank,Finance/Banking,466.76,9.28,6.09,21.33,198.5,-,19.15,0.46,TradingView,2026-05-26
+SCB,SCB X,Finance/Banking,454.56,10.02,8.36,13.42,134.5,3.08,11.20,0.6,TradingView,2026-05-26
+CPALL,CP ALL,Commerce/Retail,417.71,14.11,3.55,3.28,46.25,5.06,-,1.01,TradingView,2026-05-26
+BBL,Bangkok Bank,Finance/Banking,321.64,7.40,5.93,23.25,172.0,-,14.19,0.40,TradingView,2026-05-26
+CPN,Central Pattana,Property/REIT,297.31,15.12,3.61,4.36,66.0,-,-,0.8,TradingView,2026-05-26
+BDMS,Bangkok Dusit Medical,Healthcare,287.65,18.79,4.14,0.98,18.4,-1.60,-15.21,0.72,TradingView,2026-05-26
+SCC,Siam Cement,Industrial,270,14.38,2.22,16.00,230,-,-,0.9,TradingView,2026-05-26
+TTB,TMBThanachart Bank,Finance/Banking,220.13,10.80,5.65,0.22,2.36,-,-,0.7,TradingView,2026-05-26
+BAY,Bank of Ayudhya,Finance/Banking,215.16,6.95,2.91,4.50,31.0,21.37,-,0.38,TradingView,2026-05-26
+TOP,Thai Oil,Energy,106.11,3.34,3.79,13.68,46.0,26.71,-,1.08,TradingView,2026-05-26
+TISCO,TISCO Financial,Finance/Banking,90.47,13.41,6.86,8.43,113.0,5.61,15.01,0.09,TradingView,2026-05-26
+KTC,KrungThai Card,Finance,74.77,9.48,6.10,3.14,29.75,-,-,0.8,TradingView,2026-05-26
+KKP,Kiatnakin Phatra Bank,Finance/Banking,70.23,10.28,7.06,8.15,83.75,26.15,70.83,0.47,TradingView,2026-05-26
+HMPRO,Home Product Center,Commerce/Retail,78.91,13.90,6.33,0.44,6.10,-6.20,-20.92,1.25,TradingView,2026-05-26
+COM7,Com7,Commerce/Technology,61.48,13.95,4.27,1.83,25.50,13.33,23.19,1.14,TradingView,2026-05-26
+MEGA,Mega Lifesciences,Healthcare,30.30,14.77,4.60,2.25,35.0,9.45,37.62,0.74,TradingView,2026-05-26
+BCP,Bangchak Corporation,Energy,50.15,7.31,3.07,4.72,34.5,21.24,33.01,1.12,TradingView,2026-05-26
+CPALL,CP ALL,Commerce,417.71,14.11,3.55,3.28,46.25,5.06,-,1.01,TradingView,2026-05-26
+SPALI,Supalai,Property,27.25,7.45,8.06,2.11,15.7,-8.24,7.59,0.41,TradingView,2026-05-26
+TFG,Thaifoods Group,Agro/Food,57.36,8.07,7.11,1.26,10.20,-,-,0.7,TradingView,2026-05-26
+BJC,Berli Jucker,Commerce,57.30,14.51,3.57,0.99,14.4,-,-,0.6,TradingView,2026-05-26
+CPAXT,CP Axtra,Commerce,157.46,16.67,4.70,0.91,15.2,-,-,0.8,TradingView,2026-05-26
+RATCH,Ratch Group,Utilities,65.25,10.74,5.33,2.86,30.75,-,-,0.6,TradingView,2026-05-26
+OR,PTT Oil and Retail,Energy/Retail,152.4,16.19,4.72,0.78,12.6,-,-,0.9,TradingView,2026-05-26
+BPP,Banpu Power,Utilities,36.57,4.39,5.00,2.73,12.0,-,-,0.8,TradingView,2026-05-26
+AMATA,Amata Corporation,Industrial Estate,28.75,7.93,3.60,3.22,25.5,-,-,0.7,TradingView,2026-05-26
+MTC,Muangthai Capital,Finance,59.36,8.89,1.04,3.29,29.25,-,-,0.9,TradingView,2026-05-26
+SAWAD,Srisawad Corporation,Finance,36.05,6.98,1.78,3.17,22.1,-,-,0.8,TradingView,2026-05-26
+TCAP,Thanachart Capital,Finance,55.7,7.77,5.86,7.79,60.5,-,-,0.5,TradingView,2026-05-26
+SCCC,Siam City Cement,Industrial,42.61,11.15,7.69,12.91,144.0,-,-,0.7,TradingView,2026-05-26
+TU,Thai Union Group,Agro/Food,41.3,9.34,6.19,1.22,11.4,-,-,0.6,TradingView,2026-05-26
+AP,AP Thailand,Property,23.59,5.52,8.00,1.38,7.65,-,-,0.7,TradingView,2026-05-26
+AEONTS,AEON Thana Sinsap,Finance,23.15,7.64,5.91,12.44,95.0,-,-,0.7,TradingView,2026-05-26

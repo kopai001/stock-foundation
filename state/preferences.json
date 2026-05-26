@@ -1,0 +1,56 @@
+{
+  "_comment": "Preferences ส่วนตัวของผู้ใช้ — ระบบอ่านไฟล์นี้เพื่อปรับ output",
+
+  "language": "th",
+  "verbosity": "concise",
+
+  "investment_style": {
+    "value_weight": 0.6,
+    "momentum_weight": 0.4
+  },
+
+  "preferred_markets": ["SET", "US"],
+  "excluded_sectors": [],
+  "excluded_tickers": [],
+
+  "notification_channels": {
+    "line": {
+      "enabled": false,
+      "channel_id": "",
+      "_setup_note": "ต้องตั้ง LINE Messaging API token ใน .env"
+    },
+    "telegram": {
+      "enabled": false,
+      "bot_token_env": "TELEGRAM_BOT_TOKEN",
+      "chat_id_env": "TELEGRAM_CHAT_ID"
+    },
+    "email": {
+      "enabled": false
+    }
+  },
+
+  "schedule": {
+    "daily_brief_time": "08:00",
+    "timezone": "Asia/Bangkok",
+    "weekdays_only": true
+  },
+
+  "data_providers": {
+    "us_primary": "alphavantage",
+    "us_backup": "finnhub",
+    "us_fallback": "yfinance",
+    "th_primary": "settrade",
+    "th_backup": "setsmart",
+    "news_us": "finnhub",
+    "news_th": ["efinancethai", "stock2morrow"]
+  },
+
+  "risk_appetite": "moderate",
+  "_risk_appetite_options": "conservative | moderate | aggressive",
+
+  "auto_actions": {
+    "auto_send_signal_to_line": false,
+    "require_user_confirmation_before_signal": true,
+    "_note": "ระบบจะถามยืนยันก่อนส่งสัญญาณเสมอ"
+  }
+}

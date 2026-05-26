@@ -1,0 +1,47 @@
+{
+  "_comment": "หุ้นที่ติดตามแต่ยังไม่ได้ซื้อ — มี trigger condition",
+  "_last_updated": "2026-05-25T08:00:00+07:00",
+
+  "watchlist": [
+    {
+      "ticker": "NVDA",
+      "market": "US",
+      "sector": "Technology",
+      "added_date": "2026-04-10",
+      "trigger_condition": {
+        "type": "support_bounce",
+        "price_below": 145,
+        "with_volume_confirmation": true,
+        "rsi_oversold": true
+      },
+      "reason": "Quality AI play but overvalued at $180; waiting for pullback",
+      "max_allocation_when_triggered_pct": 4
+    },
+    {
+      "ticker": "ADVANC.BK",
+      "market": "SET",
+      "sector": "Telecom",
+      "added_date": "2026-03-20",
+      "trigger_condition": {
+        "type": "breakout",
+        "price_above": 215,
+        "with_volume_confirmation": true
+      },
+      "reason": "Dividend yield 4.5%, consolidation pattern กำลังจะ breakout",
+      "max_allocation_when_triggered_pct": 5
+    },
+    {
+      "ticker": "BBL.BK",
+      "market": "SET",
+      "sector": "Banks",
+      "added_date": "2026-05-01",
+      "trigger_condition": {
+        "type": "value_threshold",
+        "pe_below": 8,
+        "pb_below": 0.65
+      },
+      "reason": "Bank ใหญ่ valuation ถูกมาก, BOT keep rate ดีต่อ NIM",
+      "max_allocation_when_triggered_pct": 4
+    }
+  ]
+}
