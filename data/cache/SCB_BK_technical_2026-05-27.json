@@ -1,0 +1,62 @@
+{
+  "ticker": "SCB.BK",
+  "trend": "UPTREND",
+  "weekly_trend": "UP",
+  "rsi_14": 61.9,
+  "weekly_rsi_14": 41.2,
+  "macd_signal": "BULLISH",
+  "adx_14": 36.1,
+  "atr_14": 1.86,
+  "stoch_k": 83.3,
+  "bb_pct_b": 0.871,
+  "current_price": 135.0,
+  "sma_20": 132.68,
+  "sma_50": 133.99,
+  "sma_200": 126.94,
+  "w52_high": 139.93,
+  "w52_low": 105.97,
+  "support_1": 131.51,
+  "support_2": 130.0,
+  "resistance_1": 136.0,
+  "resistance_2": 137.59,
+  "fib_382": 132.78,
+  "fib_500": 130.57,
+  "fib_618": 128.36,
+  "entry_zone_low": 128.88,
+  "entry_zone_high": 134.8,
+  "stop_loss": 128.13,
+  "stop_loss_basis": "2.0 x ATR(14)=1.86 below entry midpoint 131.84",
+  "target_12m": 137.59,
+  "risk_reward_ratio": 1.55,
+  "technical_score": 79,
+  "score_breakdown": {
+    "trend_strength_25": 25,
+    "momentum_alignment_20": 20,
+    "volume_confirmation_15": 7,
+    "pattern_quality_15": 5,
+    "sr_proximity_15": 12,
+    "multitimeframe_alignment_10": 10
+  },
+  "entry_timing": "NOW",
+  "key_pattern": "Tight_Consolidation_Near_MA50, Potential_Double_Bottom",
+  "rvol": 0.89,
+  "obv_trend": "falling",
+  "trend_duration_days": 288,
+  "price_vs_sma200_pct": 6.35,
+  "sources": [
+    {
+      "type": "price_data",
+      "provider": "Yahoo Finance (yfinance fallback)",
+      "ticker": "SCB.BK",
+      "period": "2024-05-27 to 2026-05-26",
+      "rows": 487,
+      "note": "fallback per project rules; primary = Settrade Open API"
+    },
+    {
+      "type": "fundamentals",
+      "provider": "Screener cache",
+      "file": "dividend_screener_set_result_20260527.json",
+      "data_date": "2026-05-26/27"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "agent": "technical-analyst",
+  "ticker": "BAY.BK",
+  "timestamp": "2026-05-26T16:00:00+07:00",
+  "confidence": 0.75,
+  "data_freshness": "2026-05-26",
+  "result": {
+    "technical_score": 60,
+    "trend": {
+      "short_term": "UP",
+      "medium_term": "UPTREND",
+      "long_term": "UPTREND"
+    },
+    "current_price": 31.75,
+    "sma_20": 28.21,
+    "sma_50": 26.44,
+    "sma_100": 25.72,
+    "sma_200": 24.38,
+    "price_vs_sma200_pct": 30.23,
+    "w52_high": 32.50,
+    "w52_low": 19.71,
+    "indicators": {
+      "rsi_14": 79.3,
+      "macd_line": 0.9781,
+      "macd_signal_line": 0.7416,
+      "macd_histogram": 0.2366,
+      "macd_signal": "bullish_expanding",
+      "adx": 55.2,
+      "adx_plus_di": 44.2,
+      "adx_minus_di": 4.6,
+      "bollinger_upper": 30.37,
+      "bollinger_mid": 28.21,
+      "bollinger_lower": 26.04,
+      "bollinger_position": "upper",
+      "bollinger_pct_b": 1.318,
+      "stochastic_k": 87.0,
+      "stochastic_d": 84.5,
+      "stochastic_rsi": 87.0,
+      "obv_trend": "rising",
+      "mfi_14": 86.2
+    },
+    "support_levels": [28.21, 26.75, 26.44, 24.94, 24.45],
+    "resistance_levels": [32.50, 33.00, 35.00],
+    "patterns_identified": [
+      {
+        "name": "Potential Double Bottom (60d)",
+        "confidence": 0.55,
+        "type": "bullish",
+        "note": "ฐานคู่บริเวณ 23.34-23.50 ก่อนราคาพุ่งขึ้นมา"
+      }
+    ],
+    "fibonacci_levels": {
+      "swing_high": 32.50,
+      "swing_low": 23.34,
+      "fib_23.6": 30.34,
+      "fib_38.2": 29.00,
+      "fib_50.0": 27.92,
+      "fib_61.8": 26.84,
+      "fib_78.6": 25.30,
+      "note": "Fibonacci จาก swing low 23.34 ถึง swing high 32.50 (60 วันล่าสุด)"
+    },
+    "entry_zone": {
+      "low": 28.00,
+      "high": 29.50,
+      "note": "รอ pullback สู่ Fib 38.2%-50% (29.00-27.92) ก่อน entry"
+    },
+    "stop_loss": 27.50,
+    "stop_loss_basis": "ต่ำกว่า Fib 50% และ SMA20 ประมาณ 2.5 x ATR(14) = 2.35 THB ต่ำกว่า entry mid",
+    "targets": {
+      "t1": 32.50,
+      "t2": 33.00,
+      "t3": 35.00
+    },
+    "risk_reward_ratio": 2.1,
+    "signal": "WAIT — ราคา overbought (RSI=79.3, BB breakout, Stoch=87); รอ pullback สู่ Fib 38.2-50% (27.92-29.00) ก่อน entry",
+    "volume_analysis": "RVOL=5.21x vs 20d avg (วันนี้ volume สูงผิดปกติมาก 8.1M vs avg 1.57M). OBV rising. MFI=86.2 (overbought territory). สัญญาณ volume surge อาจเป็น news-driven หรือ institutional accumulation",
+    "atr_14": 0.94,
+    "rvol": 5.21,
+    "avg_volume_20d": 1565703,
+    "score_breakdown": {
+      "trend_alignment_25": 25.0,
+      "momentum_25": 11.0,
+      "volume_20": 20.0,
+      "sr_proximity_15": 0.0,
+      "pattern_quality_15": 4.4
+    }
+  },
+  "sources": [
+    {
+      "type": "price_data",
+      "provider": "Yahoo Finance (yfinance)",
+      "ticker": "BAY.BK",
+      "period": "2024-05-27 to 2026-05-26",
+      "rows": 487,
+      "note": "fallback source per project rules; primary = Settrade Open API"
+    }
+  ],
+  "limitations": [
+    "ข้อมูลจาก Yahoo Finance (yfinance) — ใช้เป็น fallback; primary source คือ Settrade Open API",
+    "Pattern detection เป็น heuristic อาจมี false positive",
+    "ไม่มี 4-hour timeframe confirmation (yfinance ไม่รองรับ 4h SET); ใช้ daily เท่านั้น",
+    "Volume data จาก SET อาจ lag หรือ adjust ต่างจาก Settrade",
+    "ราคา +30.2% เหนือ SMA200 — ถือว่า extended มาก; ความเสี่ยง mean-reversion สูง",
+    "RVOL 5.21x วันนี้ผิดปกติ — อาจมี corporate news ที่ยังไม่ถูกสะท้อนใน analysis นี้"
+  ]
+}
