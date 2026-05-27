@@ -4,6 +4,22 @@
 > หลักการ: เก็บเฉพาะข้อมูลที่ไม่เปลี่ยน + กฎที่ทุก agent ต้องเคารพ
 > ข้อมูลที่เปลี่ยนบ่อย (พอร์ตปัจจุบัน, watchlist) เก็บใน `state/` แทน
 
+## Index Files (อ่านก่อน — ประหยัด context)
+
+| Index | เนื้อหา | อัพเดท |
+|---|---|---|
+| `.claude/AGENTS_INDEX.md` | Agent registry + dispatch order + score formula | Manual (เมื่อแก้ agent) |
+| `state/INDEX.md` | Portfolio snapshot: holdings, cash%, limits, watchlist | Auto (hook ทุกครั้งที่แก้ state/*.json) |
+| `data/cache/INDEX.json` | Cache manifest: ไฟล์ไหนยังสด, ไหน expired | Auto (hook ทุกครั้งที่เขียน cache) |
+
+**กฎการอ่าน:**
+- Orchestrator → อ่าน `AGENTS_INDEX.md` แทนการ list agents เอง
+- ทุก agent → อ่าน `state/INDEX.md` ก่อน; load `state/portfolio.json` เต็มเฉพาะเมื่อต้องการ per-position detail
+- ทุก agent → เช็ค `data/cache/INDEX.json` ก่อน fetch API; ถ้า `expired: false` → ใช้ cache file ที่มี
+- **อย่าอ่าน portfolio.json / watchlist.json เต็มถ้า INDEX.md ตอบได้แล้ว**
+
+**Auto-update:** hook PostToolUse รัน `python scripts/update-indexes.py` อัตโนมัติหลัง Write/Edit ทุกครั้ง
+
 ---
 
 ## 1. Project Identity

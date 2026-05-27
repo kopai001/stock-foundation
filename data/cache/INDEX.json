@@ -1,0 +1,54 @@
+{
+  "_updated": "2026-05-27T11:37+07:00",
+  "_tz": "Asia/Bangkok",
+  "files": {
+    "BAY_BK_technical_2026-05-26.json": {
+      "ticker": "BAY.BK",
+      "modified": "2026-05-26T16:09",
+      "age_h": 19.5,
+      "ttl_h": 24,
+      "expired": false,
+      "size_kb": 3.9
+    },
+    "dividend_screener_set_result_20260527.json": {
+      "ticker": "dividend",
+      "modified": "2026-05-27T09:40",
+      "age_h": 1.9,
+      "ttl_h": 24,
+      "expired": false,
+      "size_kb": 12.4
+    },
+    "KKP_BK_technical_2026-05-27.json": {
+      "ticker": "KKP.BK",
+      "modified": "2026-05-27T09:47",
+      "age_h": 1.8,
+      "ttl_h": 24,
+      "expired": false,
+      "size_kb": 2.5
+    },
+    "PTTEP_BK_technical_2026-05-27.json": {
+      "ticker": "PTTEP.BK",
+      "modified": "2026-05-27T09:45",
+      "age_h": 1.9,
+      "ttl_h": 24,
+      "expired": false,
+      "size_kb": 3.1
+    },
+    "SCB_BK_technical_2026-05-27.json": {
+      "ticker": "SCB.BK",
+      "modified": "2026-05-27T09:45",
+      "age_h": 1.9,
+      "ttl_h": 24,
+      "expired": false,
+      "size_kb": 1.6
+    },
+    "screener_set_20260526.json": {
+      "ticker": "screener",
+      "modified": "2026-05-26T11:21",
+      "age_h": 24.3,
+      "ttl_h": 24,
+      "expired": true,
+      "size_kb": 21.8
+    }
+  }
+}
